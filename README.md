@@ -13,8 +13,8 @@ The dashboard transforms raw data into meaningful business insights through dyna
 Users can select individual representatives using interactive slicers, allowing the dashboard's KPI cards and connected charts to automatically update based on the selected representative.
 
 ##  Dashboard Preview
+<img width="2439" height="1536" alt="image" src="https://github.com/user-attachments/assets/53b54af1-db6b-4a7c-afd3-ef999f72f11f" />
 
-![Call Center Interactive Dashboard](images/dashboard.png)
 
 ## Project Objectives
 
